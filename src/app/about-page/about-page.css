@@ -1,0 +1,83 @@
+* {
+  font-family: 'Montserrat', sans-serif;
+  box-sizing: border-box;
+}
+
+/* Hero */
+.hero {
+  height: 70vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('https://press.un.org/sites/default/files/styles/slider_990x415/public/uploads/2025/12/SC%20Chamber%201965%20Slider_0.png?itok=V82MpNQq');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 40px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  border: 2px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s ease;
+  font-weight: bolder;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.btn-basic {
+  margin: 16px 0;
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.btn-basic:hover {
+  background: #e0e0e0;
+}
+
+/* About Section */
+.about {
+  padding: 60px 200px;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.about p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.note {
+  margin-top: 10px;
+}

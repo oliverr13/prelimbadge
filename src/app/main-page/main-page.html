@@ -1,0 +1,26 @@
+<!-- Hero Section -->
+<header
+  class="hero"
+  [style.backgroundImage]="'url(' + hero.image + ')'"
+>
+  <div class="hero-overlay">
+    <h1>{{ hero.title }}</h1>
+    <p class="subtitle">{{ hero.subtitle }}</p>
+    <span class="note">{{ hero.note }}</span>
+  </div>
+</header>
+
+<!-- Section Title -->
+<section class="section-title">
+  <h2>Be with us in our Global Conferences!</h2>
+</section>
+
+<!-- Conference Cards -->
+<section class="cards">
+  <div class="card" *ngFor="let conf of conferences">
+    <img [src]="conf.image" [alt]="conf.city" />
+    <h3>{{ conf.city }}</h3>
+    <p>{{ conf.description }}</p>
+    <span class="field">{{ conf.field }}</span>
+  </div>
+</section>
