@@ -1,7 +1,7 @@
 # example netlify.toml
 [build]
   command = "npm run build"
-  publish = "dist/prelimbadge/browser"
+  publish = "dist/prelimbadge/browser/browser"
   functions = "netlify/functions"
 
 
